@@ -1,0 +1,33 @@
+{
+  "name": "sideout",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently -n api,ui -c blue,green \"npm run dev --workspace=apps/api\" \"npm run dev --workspace=apps/ui\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ale-x-hr/SideOut.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ale-x-hr/SideOut/issues"
+  },
+  "homepage": "https://github.com/ale-x-hr/SideOut#readme",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.89.0"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
